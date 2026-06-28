@@ -10,7 +10,7 @@ Every project follows the same pipeline: **EDA (Exploratory Data Analysis) → P
 
 | # | Project | Dataset | Focus | Status |
 |---|---------|---------|-------|--------|
-| 1 | [House Price Prediction](./regression/01-house-price-prediction) | Kaggle: House Prices | Feature engineering, regularization | Planned |
+| 1 | [House Price Prediction](./Regression/01-house-price-prediction) | Kaggle: House Prices | Feature engineering, regularization | Planned |
 | 2 | [Used Car Price Estimator](./regression/02-used-car-price) | Kaggle: Car Prices | Handling missing data, polynomial regression | Planned |
 | 3 | [Taxi Fare Prediction](./regression/03-taxi-fare-prediction) | Kaggle: NYC Taxi | Feature engineering with geo/time data | Planned |
 
