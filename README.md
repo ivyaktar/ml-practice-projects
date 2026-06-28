@@ -70,4 +70,3 @@ Currently working through Andrew Ng's Machine Learning Specialization on Courser
 ## Contact
 
 [Your name] — BRAC University, CSE — [email/contact]
-# ml-practice-projects
